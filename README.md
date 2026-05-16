@@ -6,6 +6,8 @@ Navigation: Use JavaScript for "Next/Prev" buttons and a "Lightbox" view.
 Interactivity: Include hover effects and smooth transitions.
 Responsiveness: Ensure it works on mobile, tablet, and desktop.
 Bonus: Add image filters or searchable categories.
+
+
 🔢 TASK 2: Build a Calculator
 Create a fully functional web-based calculator.
 Tech Stack: Use HTML, CSS, and JavaScript.
